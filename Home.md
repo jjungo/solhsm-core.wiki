@@ -1,6 +1,6 @@
 Welcome to the solhsm-core wiki!
 
-* Overview
+* [Overview](https://github.com/jjungo/solhsm-core/wiki/Overview)
 * Install & Setup
 * Spec
 * Internal stuff
