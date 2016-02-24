@@ -4,6 +4,5 @@
 * [Spec] (https://github.com/jjungo/solhsm-core/wiki/Spec)
 * [Internal stuff](https://github.com/jjungo/solhsm-core/wiki/Internal-stuff)
 * Well know security issues
-* Benchmarks
 * [Todo] (https://github.com/jjungo/solhsm-core/wiki/Todos)
 * [Troubleshooting] (https://github.com/jjungo/solhsm-core/wiki/Troubleshooting)
