@@ -1,7 +1,7 @@
 # Resources
 * [Overview](https://github.com/jjungo/solhsm-core/wiki/Overview)
 * [Install & Setup] (https://github.com/jjungo/solhsm-core/wiki/install-&-Setup)
-* Spec
+* [Spec] (https://github.com/jjungo/solhsm-core/wiki/Spec)
 * Internal stuff
 * Well know security issues
 * Benchmarks
