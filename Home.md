@@ -7,3 +7,4 @@ Welcome to the solhsm-core wiki!
 * Well know security issues
 * Benchmarks
 * [Todo] (https://github.com/jjungo/solhsm-core/wiki/Todos)
+* [Troubleshooting] (https://github.com/jjungo/solhsm-core/wiki/Troubleshooting)
