@@ -5,4 +5,4 @@
 * Internal stuff
 * Well know security issues
 * Benchmarks
-* Todo
+* [Todo] (https://github.com/jjungo/solhsm-core/wiki/Todos)
