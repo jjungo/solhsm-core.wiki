@@ -34,3 +34,7 @@ Dummy keys:
     dummy_key = RSA.construct((n, e, d, p, q, 0))
     rsa_priv_dum = dummy_key.exportKey("PEM")
     rsa_pub_dum = dummy_key.publickey().exportKey("PEM")
+
+## Key storage
+Yes, RSA are store in plain text into the database and we're working on a secure
+way to encrypt it in database.
