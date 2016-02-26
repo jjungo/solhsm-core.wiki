@@ -28,7 +28,7 @@ Create your curve certificates:
 
     cd tools
     make
-    ./generate_cert <cert_name>
+    ./generate_cert server
 
 `./generate_cert cert_name will` create public (*.cert) and private
 (*.cert_secret) certificate. Keys are generate on 256 bits (ECC with
@@ -36,7 +36,8 @@ Curve25519).
 
 Theses certificates MUST be in `/etc/hsm/server/`
 
-Then you need to share your public certificate (server.cert) with your client
+Then you need to share your public certificate (server.cert) with your 
+[solhsm-engine](https://github.com/jjungo/solhsm-engine) client
 and import the public certificate of your client in the
 `/etc/hsm/server/pub_key` directory. Example:
 
