@@ -48,6 +48,8 @@ and import the public certificate of your client in the
     ├── server.cert
     └── server.cert_secret
 
+The next step is to create a pair of RSA keys with the [management tool](https://github.com/jjungo/solhsm-mgmt).
+
 ## Run
 
     sudo /etc/init.d/hsm-core start
