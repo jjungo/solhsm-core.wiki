@@ -19,7 +19,7 @@ manages and stores keys. Today solHSM-core provides only four RSA methods (`pub_
 delegation to the HSM.
 * **[solHSM-mgmt](https://github.com/jjungo/solhsm-mgmt)** is a python script on the HSM side which facilitates keys
 management. All keys are stored in a sqlite db.
-* **solHSM-demo** is just a full working demo running on Docker.
+* **[solHSM-demo](https://github.com/jjungo/solhsm-demo)** is just a full working demo running on Docker.
 
 # Authors
 Titouan Mesot: solhsm-ENGINE
