@@ -23,7 +23,7 @@ and need private key for signing this exchange with the web client. So the
 server establish a secure connection with the HSM an delegates this signature.
 3. HSM perform the signature with the private key and deliver the response
 to the web server.
-4. The web server can purchase the TLS establishment.
+4. The web server can continue the TLS establishment.
 
 If you doesn't know SSL/TLS, please refer to RFCs
 
