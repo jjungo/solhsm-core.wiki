@@ -14,7 +14,7 @@
     libssl-dev
     rsyslog
 
-Theses packages can be installed by the `install_dep.sh` script, just run it.
+These packages can be installed by the `install_dep.sh` script, just run it.
 
 ## Install
 
@@ -31,10 +31,10 @@ Create your curve certificates:
     ./generate_cert server
 
 `./generate_cert cert_name will` create public (*.cert) and private
-(*.cert_secret) certificate. Keys are generate on 256 bits (ECC with
+(*.cert_secret) certificate. Keys are generated on 256 bits (ECC with
 Curve25519).
 
-Theses certificates MUST be in `/etc/hsm/server/`
+These certificates MUST be in `/etc/hsm/server/`
 
 Then you need to share your public certificate (server.cert) with your 
 [solhsm-engine](https://github.com/jjungo/solhsm-engine) client
