@@ -1,10 +1,10 @@
 ## Dummy keys
-During the starting (only) of the Stunnel proxy, it seems to would like to load an
-RSA private key. This mean that Stunnel ask our HSM to send it the RSA private
-key and this it forbidden in our concept. We found that Stunnel does not perform
-any RSA encryption/decryption with this dummy key during an TLS establishment.
-Our workaround is to create a pair of dummy keys for each usefull RSA pair of
-keys. dummy keys are made like this:
+During its starting (only), the Stunnel proxy seems to want to load a
+RSA private key. This means that Stunnel asks our HSM to send it the RSA private
+key, and this is forbidden in our concept. We found that Stunnel does not perform
+any RSA encryption/decryption with this dummy key during a TLS establishment.
+Our workaround is to create a pair of dummy keys for each useful RSA pair of
+keys. Dummy keys are made like this:
 
 Definition:
 
@@ -16,7 +16,7 @@ Definition:
     pub key: (n,e)
     priv key: (n,d)
 
-usefull keys:
+Useful keys:
 
     rng = Random.new().read
     rsa_key = RSA.generate(size, rng)
@@ -36,5 +36,5 @@ Dummy keys:
     rsa_pub_dum = dummy_key.publickey().exportKey("PEM")
 
 ## Key storage
-Yes, RSA are store in plain text into the database and we're working on a secure
-way to encrypt it in database.
+Yes, RSA are stored in plain text into the database, and we're working on a secure
+way to encrypt them.
